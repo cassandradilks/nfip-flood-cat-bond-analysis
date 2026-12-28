@@ -96,4 +96,4 @@ Files in this repository:
 
 ## AI assistance
 
-Developed with AI assistance (Claude) for code review, debugging and discussion of methodology. All analysis choices were reviewed by the author.
+Developed with AI assistance (Claude) for code review and debugging. All analysis choices were reviewed by the author.
